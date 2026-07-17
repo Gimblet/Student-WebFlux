@@ -2,6 +2,11 @@
 
 Extremely simple REST API to try out **Reactive Programming** with **Spring WebFlux**.
 
+## Endpoints
+
+- GET : /students (Shows all active users)
+- POST : /students/new (Requires a valid body. Allows creation of a new student)
+
 ## Quick start (recommended): Docker
 
 If you have Docker installed, this is the fastest way to build and run the project.
@@ -21,6 +26,10 @@ docker run --rm -p 8080:8080 --name student-webflux student-webflux
 The API should now be available at:
 
 - http://localhost:8080
+
+A Swagger OpenAPI is inclued as well with the available endpoints at:
+
+- http://localhost:8080/swagger-ui/index.html
 
 ### 3) Stop the container
 
